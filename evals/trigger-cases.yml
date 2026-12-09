@@ -1,0 +1,6 @@
+should:
+  - "Give me a prompt to critique my backtest"
+  - "A ready-made prompt for learning Kelly, adapted to my $10k account"
+should_not:
+  - "Now actually run that critique on this file"
+  - "Write the code for a reversal backtest"
